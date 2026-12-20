@@ -1,0 +1,20 @@
+{
+  "name": "pyefergy",
+  "package": "pyefergy",
+  "version": "1.0.0",
+  "title": "مكتبة pyefergy للغة APL",
+  "description": "مكتبة pyefergy للغة APL. كلمات عربية للغة APL تلف حزمة pyefergy.",
+  "entry": "pyefergy_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "pyefergy"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "pyefergy"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-pyefergy"
+}

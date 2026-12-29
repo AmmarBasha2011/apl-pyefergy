@@ -1,3 +1,5 @@
+Last updated: 2026-12-20
+
 # مكتبة pyefergy للغة APL
 
 مكتبة pyefergy للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `pyefergy`.
